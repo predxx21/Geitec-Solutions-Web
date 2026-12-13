@@ -7,7 +7,7 @@ import Image from 'next/image'
 export const metadata: Metadata = {
   title: 'Servicios',
   description:
-    'Servicios de consultoría ambiental en Perú: instrumentos de gestión ambiental, planes y estudios ambientales, agua y saneamiento, residuos sólidos, monitoreo ambiental y seguridad y salud ocupacional.',
+    'Servicios de consultoría ambiental en Perú: instrumentos de gestión ambiental, huella de carbono, huella hídrica, planes y estudios ambientales, agua y saneamiento, recolección y valorización de residuos sólidos, monitoreo ambiental y seguridad y salud ocupacional.',
   alternates: {
     canonical: '/servicios',
   },

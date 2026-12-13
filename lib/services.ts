@@ -12,10 +12,11 @@ export const services: Service[] = [
   {
     slug: 'instrumentos-gestion-ambiental',
     title: 'Instrumentos de Gestión Ambiental',
-    shortDescription: 'Elaboración de instrumentos ambientales para proyectos y actividades en curso.',
-    description: 'Preparamos los instrumentos de gestión ambiental que tu proyecto necesita para sustentar sus compromisos ambientales ante las entidades correspondientes.',
+    shortDescription: 'Elaboración de instrumentos ambientales, huella de carbono y huella hídrica para proyectos y actividades en curso.',
+    description: 'Preparamos los instrumentos de gestión ambiental que tu proyecto necesita para sustentar sus compromisos ambientales ante las entidades correspondientes, además de la medición y gestión de huella de carbono y huella hídrica.',
     image: "/imagenes_emp/Instrumentos de Gestión Ambiental/474066178_1022559849905807_5295934143976118212_n.jpg",
     gallery: [
+      "/imagenes_emp/Instrumentos de Gestión Ambiental/iga-huella-carbono.jpg",
       "/imagenes_emp/Instrumentos de Gestión Ambiental/474066178_1022559849905807_5295934143976118212_n.jpg",
       "/imagenes_emp/Instrumentos de Gestión Ambiental/474609869_1022559799905812_2658856240401714256_n.jpg",
       "/imagenes_emp/Instrumentos de Gestión Ambiental/480781784_631004472866054_8262965074594808584_n.jpg",
@@ -34,7 +35,9 @@ export const services: Service[] = [
       'Evaluación Ambiental Preliminar (EVAP)',
       'Informe de Gestión Ambiental (IGA) y DAA',
       'FICA, DAAC, FITSA, FTA e ITS',
-      'Certificado de Inexistencia de Restos Arqueológicos (CIRA)'
+      'Certificado de Inexistencia de Restos Arqueológicos (CIRA)',
+      'Medición y gestión de Huella de Carbono',
+      'Evaluación y gestión de Huella Hídrica'
     ]
   },
   {
@@ -86,6 +89,7 @@ export const services: Service[] = [
       'Monitoreo e informe de calidad de agua para consumo humano',
       'Permisos de uso de agua',
       'Autorizaciones para vertimiento, reúso o infiltración de aguas residuales',
+      'Evaluación de Huella Hídrica',
       'Estudios a nivel de perfil, factibilidad y expediente técnico de proyectos de saneamiento'
     ]
   },
@@ -111,7 +115,28 @@ export const services: Service[] = [
       'Planes Integrales de Gestión Ambiental de Residuos Sólidos (PIGARS)',
       'Estudios de Caracterización Física de Residuos Sólidos',
       'Estudios a nivel de perfil, factibilidad y expediente técnico para rellenos sanitarios',
-      'Recolección, transporte, tratamiento, valorización y disposición final de residuos peligrosos y no peligrosos'
+      'Recolección, transporte, tratamiento, valorización y disposición final de residuos peligrosos y no peligrosos',
+      'Valorización de residuos orgánicos'
+    ]
+  },
+  {
+    slug: 'recoleccion-valorizacion-residuos',
+    title: 'Recolección y Valorización de Residuos Sólidos',
+    shortDescription: 'Recolección de residuos sólidos peligrosos y no peligrosos, y valorización de residuos orgánicos.',
+    description: 'Ejecutamos la recolección y transporte seguro de residuos sólidos peligrosos y no peligrosos, así como la valorización de residuos orgánicos para promover una gestión sostenible y economía circular.',
+    image: "/imagenes_emp/Gestión de Residuos Sólidos/residuos-recoleccion-valorizacion.jpg",
+    gallery: [
+      "/imagenes_emp/Gestión de Residuos Sólidos/residuos-recoleccion-valorizacion.jpg",
+      "/imagenes_emp/Gestión de Residuos Sólidos/residuos-recoleccion-transporte.jpg",
+      "/imagenes_emp/Gestión de Residuos Sólidos/residuos-punto-segregacion.jpg",
+      "/imagenes_emp/Gestión de Residuos Sólidos/residuos-segregacion-campo.jpg",
+      "/imagenes_emp/Gestión de Residuos Sólidos/residuos-visita-planta-industrial.jpg"
+    ],
+    details: [
+      'Recolección de residuos sólidos peligrosos y no peligrosos',
+      'Valorización de residuos orgánicos',
+      'Transporte autorizado, trazabilidad y disposición final',
+      'Segregación en fuente y manejo operativo en planta'
     ]
   },
   {

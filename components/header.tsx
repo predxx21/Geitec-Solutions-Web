@@ -44,8 +44,14 @@ export default function Header() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="py-3 flex items-center justify-between">
           <Link href="/" className="flex items-center hover:opacity-85 transition" aria-label="Ir al inicio">
-            <div className="w-52 h-24 sm:w-60 flex items-center justify-center overflow-hidden">
-              <Image src="/logo-transparent.png" alt="Logo de Geitec Solutions" width={240} height={100} className="object-contain" />
+            <div className="h-20 sm:h-24 py-1 flex items-center justify-center">
+              <Image
+                src="/logo-transparent.png"
+                alt="Logo de Geitec Solutions"
+                width={596}
+                height={314}
+                className="h-full w-auto object-contain"
+              />
             </div>
           </Link>
 

@@ -6,7 +6,7 @@ const SITE_URL = 'https://geitec-solutions.pe'
 const SITE_NAME = 'Geitec Solutions'
 
 const siteDescription =
-  'Consultoría ambiental en Huaral, Perú: auditorías ambientales, planes de manejo, diagnósticos ambientales, gestión de residuos sólidos, monitoreo ambiental y seguridad y salud ocupacional.'
+  'Consultoría ambiental en Huaral, Perú: instrumentos de gestión ambiental, huella de carbono, huella hídrica, recolección y valorización de residuos sólidos, monitoreo ambiental y seguridad y salud ocupacional.'
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -70,6 +70,10 @@ export const metadata: Metadata = {
     'plan de manejo ambiental',
     'diagnóstico ambiental',
     'gestión de residuos sólidos',
+    'recolección de residuos peligrosos y no peligrosos',
+    'valorización de residuos orgánicos',
+    'huella de carbono',
+    'huella hídrica',
     'monitoreo ambiental',
     'seguridad y salud ocupacional',
     'Huaral',
