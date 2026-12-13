@@ -107,6 +107,16 @@ const staff = [
     image: '/staff/yotnan-solorzano.png',
     featured: false,
   },
+  {
+    role: 'Profesional del staff',
+    name: 'Alexis Jara Charca',
+    title: 'Especialista en Relaciones Comunitarias y Gestión Social',
+    credential: null,
+    description:
+      'Especialista en relaciones comunitarias y gestión social, con experiencia en proyectos de los sectores minero y energético. Ha liderado el relacionamiento con comunidades y grupos de interés, la gestión de compromisos sociales y programas de responsabilidad social, siempre buscando generar confianza, prevenir conflictos y lograr un impacto sostenible en los territorios.',
+    image: '/staff/alexis-jara.png',
+    featured: false,
+  },
 ]
 
 export default function NosotrosPage() {
